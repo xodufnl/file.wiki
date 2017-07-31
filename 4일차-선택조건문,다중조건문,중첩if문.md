@@ -101,3 +101,18 @@ public class 조건문10 {
 			System.out.println("아이디가 틀렸습니다!!");
 			}
 		}
+--------------------------------------------------------------------------------------------------------------------
+정수 만들기
+public class 조건문13 {
+	public static void main(String[] args) {
+		
+		Scanner scan = new Scanner(System.in);
+		System.out.print("정수 입력: ");
+		int a = scan.nextInt();
+		if(a<0) {
+			System.out.println("num="+(a*-1));
+		}else {
+			System.out.print("num="+a);
+		}
+	}
+}
